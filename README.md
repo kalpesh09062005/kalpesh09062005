@@ -1,5 +1,8 @@
 # 💫 About Me:
-I am Kalpesh Badgujar as in India currently pursuing <br>a Bachelor of Computer Science (BCS).<br>Skills: Proficient in Java, Python, C++, and HTML, with AI Intern By <br>Naviotech Solution Pvt Ltd.
+I am Kalpesh Badgujar from India, currently pursuing a Master of Computer Applications (MCA) after completing my Bachelor of Computer Science (BCS).<br>
+💻 **Skills:** Proficient in Networking, Linux, Java, Python, C++, and HTML.<br>
+🚀 **Experience:* Cloud Engineering Intern at BinaryBrains.
+                  AI Intern at Naviotech Solution Pvt Ltd.
 
 
 ## 🌐 Socials:
